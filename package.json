@@ -1,7 +1,7 @@
 {
   "name": "highmark-markdown",
   "author": "James Smith",
-  "version": "1.2.283",
+  "version": "1.2.284",
   "license": "MIT, Anti-996",
   "homepage": "https://github.com/djalbat/highmark-markdown",
   "description": "Highmark's Markdown and Markdown Style languages.",
@@ -11,10 +11,10 @@
   },
   "dependencies": {
     "necessary": "^17.7.2",
-    "occam-dom": "^6.1.121",
+    "occam-dom": "^6.1.123",
     "occam-lexers": "^24.0.31",
-    "occam-parsers": "^24.0.101",
-    "occam-query": "^4.1.299"
+    "occam-parsers": "^24.0.104",
+    "occam-query": "^4.1.301"
   },
   "devDependencies": {
     "@swc/core": "1.13.20",
