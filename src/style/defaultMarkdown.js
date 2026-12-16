@@ -1,5 +1,8 @@
 "use strict";
 
+import stixTwoFontMixin from "../fontMixin/stixTwo";
+import inconsolataFontMixin from "../fontMixin/inconsolata";
+
 const defaultMarkdownStyle = `
 
 \`\`\`
@@ -12,8 +15,9 @@ const defaultMarkdownStyle = `
   justify-content: flex-start;
 \`\`\`
 
+${stixTwoFontMixin}
+
 colour: black;
-font-family: "STIXTwoText";
 padding-top: 56pt;
 padding-left: 56pt;
 padding-right: 56pt;
@@ -98,8 +102,10 @@ unorderedItem {
 
 blockListing,
 inlineListing {
+
+  ${inconsolataFontMixin}
+
   colour: white;
-  font-family: "Inconsolata";
   background-colour: black;
 }
 

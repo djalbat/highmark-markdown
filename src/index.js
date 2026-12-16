@@ -32,9 +32,6 @@ export { default as DocumentMarkdownNode } from "./node/markdown/document";
 export { default as BlockListingHTMLNode } from "./node/html/listing/block";
 export { default as FootnotesListHTMLNode } from "./node/html/list/footnotes";
 
-export { default as stixTwoFontMixin } from "./fontMixin/stixTwo";
-export { default as inconsolataFontMixin } from "./fontMixin/inconsolata";
-
 export { default as stixTwoFontStyle } from "./style/font/stixTwo";
 export { default as inconsolataFontStyle } from "./style/font/inconsolata";
 export { default as defaultMarkdownStyle } from "./style/defaultMarkdown";

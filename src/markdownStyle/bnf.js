@@ -38,8 +38,12 @@ const bnf = `
     
     pseudoClass.   ::=  ":"<NO_WHITESPACE>identifier ;
     
-    values         ::=  value+ ;
+    values         ::=  value ( "," value )*
     
+                     |  value+ 
+                     
+                     ;
+               
     name.          ::=  identifier ;
     
     value.         ::=  identifier ( <NO_WHITESPACE>"(" arguments ")" )?

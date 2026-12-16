@@ -250,7 +250,6 @@ class View extends Element {
     this.hideHTMLContainerDiv();
     this.hidePreviewContainerDiv();
     this.showPlainTextContainerDiv();
-
     this.hideCSSParseTreeTextarea();
     this.showHTMLParseTreeTextarea();
   }
@@ -260,7 +259,6 @@ class View extends Element {
     this.hideHTMLContainerDiv();
     this.showPreviewContainerDiv();
     this.hidePlainTextContainerDiv();
-
     this.hideCSSParseTreeTextarea();
     this.showHTMLParseTreeTextarea();
   }
@@ -270,7 +268,6 @@ class View extends Element {
     this.showHTMLContainerDiv();
     this.hidePreviewContainerDiv();
     this.hidePlainTextContainerDiv();
-
     this.hideCSSParseTreeTextarea();
     this.showHTMLParseTreeTextarea();
   }
@@ -280,7 +277,6 @@ class View extends Element {
     this.hideHTMLContainerDiv();
     this.hidePreviewContainerDiv();
     this.hidePlainTextContainerDiv();
-
     this.showCSSParseTreeTextarea();
     this.hideHTMLParseTreeTextarea();
   }
@@ -437,27 +433,8 @@ class View extends Element {
   static initialMarkdown = initialMarkdown;
 
   static initialMarkdownStyle = `
-  
-contentsList {
-  padding-left: 0;
-  list-style-type: none;
 
-  contentsList {
-    padding-top: 13pt;
-    padding-left: 13pt;
-  }
-}
-
-footnoteItem {
-  font-size: 11pt;
-
-  paragraph {
-    font-size: 11pt;
-    text-align: justify;
-    line-height: 17pt;
-    padding-left: 3pt;
-  }
-}
+font-family: a, b;  
   
   `;
 
