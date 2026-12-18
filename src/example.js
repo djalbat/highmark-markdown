@@ -5,13 +5,13 @@ import "juxtapose";
 import withStyle from "easy-with-style";  ///
 
 import { Body } from "easy";
-import { MarkdownStyleElement, DefaultMarkdownStyleElement } from "./index";  ///
+import { stixTwoFontStyle, inconsolataFontStyle, MarkdownStyleElement, DefaultMarkdownStyleElement } from "./index";  ///
 
 import View from "./example/view";
 
 import { CSS_SELECTORS_STRING } from "./example/constants";
 
-const { renderStyles } = withStyle;
+const { renderStyle, renderStyles } = withStyle;
 
 const cssSelectorsString = CSS_SELECTORS_STRING;
 
@@ -20,6 +20,10 @@ DefaultMarkdownStyleElement.fromCSSSelectorsString(cssSelectorsString);
 const markdownStyleElement = MarkdownStyleElement.fromCSSSelectorsString(cssSelectorsString);
 
 renderStyles();
+
+renderStyle(stixTwoFontStyle);
+
+renderStyle(inconsolataFontStyle);
 
 const body = new Body();
 
